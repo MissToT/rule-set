@@ -5,3 +5,4 @@
 # posfie 
 +.posfie.com
 +.tgstc.com
++.jp

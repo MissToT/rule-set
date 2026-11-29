@@ -16,3 +16,4 @@ pubu.api.useinsider.com
 +.hanimeone.me
 +.javchu.com
 vdownload.hembed.com
++.tw

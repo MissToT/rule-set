@@ -1,3 +1,4 @@
++.jp
 # Fantia
 +.fantia.jp
 # Bookwalker
@@ -5,4 +6,6 @@
 # posfie 
 +.posfie.com
 +.tgstc.com
-+.jp
+# シーモア
++.cmoa.jp
++.nttsolmare.com

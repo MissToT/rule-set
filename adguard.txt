@@ -1,5 +1,5 @@
 ! Title: AdGuard Rule List
-! Updated: 2026-12-04 04:24:26
+! Updated: 2026-12-05 02:12:34
 ! Total Rules: 100116
 @@||ad.azure.com^
 @@||ads.finance^

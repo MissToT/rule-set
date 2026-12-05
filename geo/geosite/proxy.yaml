@@ -1,5 +1,4 @@
 payload:
-  - '(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\.akamaized\.net$'
   - '*1drv*'
   - '*1e100*'
   - '*abema*'

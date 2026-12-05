@@ -3,7 +3,7 @@
   "rules": [
     {
       "domain": [
-        "(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\\\.akamaized\\\\.net$",
+        "(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\.akamaized\\.net$",
         "1password.drift.click",
         "a.ppy.sh",
         "a4e8s8k3.map2.ssl.hwcdn.net",

@@ -1,4 +1,5 @@
 payload:
+  - '(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\.akamaized\\.net$'
   - '+.ad.games.dmm.com'
   - '+.ads-pixiv.net'
   - '+.bluekai.com'
@@ -46,4 +47,5 @@ payload:
   - '+.triokini.com'
   - 'api-p.videomarket.jp'
   - 'binb-cmoa.akamaized.net'
+  - 'cmoa.akamaized.net'
   - 'free-binb-cmoa.akamaized.net'

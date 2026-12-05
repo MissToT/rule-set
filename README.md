@@ -1,6 +1,6 @@
 # Mihomo 代理规则集
 
-最后更新: 2026-12-05 11:38:50 (UTC+8)
+最后更新: 2026-12-05 11:45:53 (UTC+8)
 
 ## GeoSite 域名规则
 
@@ -20,12 +20,12 @@
 | games | [MRS](geo/geosite/games.mrs) / [YAML](geo/geosite/games.yaml) | 1,363 |
 | google | [MRS](geo/geosite/google.mrs) / [YAML](geo/geosite/google.yaml) | 1,053 |
 | googlefcm | [MRS](geo/geosite/googlefcm.mrs) / [YAML](geo/geosite/googlefcm.yaml) | 10 |
-| japan | [MRS](geo/geosite/japan.mrs) / [YAML](geo/geosite/japan.yaml) | 50 |
+| japan | [MRS](geo/geosite/japan.mrs) / [YAML](geo/geosite/japan.yaml) | 49 |
 | microsoft | [MRS](geo/geosite/microsoft.mrs) / [YAML](geo/geosite/microsoft.yaml) | 572 |
 | microsoft-cn | [MRS](geo/geosite/microsoft-cn.mrs) / [YAML](geo/geosite/microsoft-cn.yaml) | 189 |
 | mihoyo-cn | [MRS](geo/geosite/mihoyo-cn.mrs) / [YAML](geo/geosite/mihoyo-cn.yaml) | 16 |
 | private | [MRS](geo/geosite/private.mrs) / [YAML](geo/geosite/private.yaml) | 132 |
-| proxy | [MRS](geo/geosite/proxy.mrs) / [YAML](geo/geosite/proxy.yaml) | 31,251 |
+| proxy | [MRS](geo/geosite/proxy.mrs) / [YAML](geo/geosite/proxy.yaml) | 31,250 |
 | sniffer-filter | [MRS](geo/geosite/sniffer-filter.mrs) / [YAML](geo/geosite/sniffer-filter.yaml) | 7 |
 | taiwan | [MRS](geo/geosite/taiwan.mrs) / [YAML](geo/geosite/taiwan.yaml) | 19 |
 | telegram | [MRS](geo/geosite/telegram.mrs) / [YAML](geo/geosite/telegram.yaml) | 21 |

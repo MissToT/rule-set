@@ -3,7 +3,9 @@
   "rules": [
     {
       "domain": [
-        "api-p.videomarket.jp"
+        "api-p.videomarket.jp",
+        "binb-cmoa.akamaized.net",
+        "free-binb-cmoa.akamaized.net"
       ],
       "domain_suffix": [
         "ad.games.dmm.com",

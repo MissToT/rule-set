@@ -1,6 +1,6 @@
 # Sing-box 代理规则集
 
-最后更新: 2026-12-05 10:14:17 (UTC+8)
+最后更新: 2026-12-05 11:34:46 (UTC+8)
 
 ## GeoSite 域名规则
 
@@ -20,12 +20,12 @@
 | games | [SRS](geo/geosite/games.srs) / [JSON](geo/geosite/games.json) | 1,366 |
 | google | [SRS](geo/geosite/google.srs) / [JSON](geo/geosite/google.json) | 1,055 |
 | googlefcm | [SRS](geo/geosite/googlefcm.srs) / [JSON](geo/geosite/googlefcm.json) | 10 |
-| japan | [SRS](geo/geosite/japan.srs) / [JSON](geo/geosite/japan.json) | 48 |
+| japan | [SRS](geo/geosite/japan.srs) / [JSON](geo/geosite/japan.json) | 50 |
 | microsoft | [SRS](geo/geosite/microsoft.srs) / [JSON](geo/geosite/microsoft.json) | 572 |
 | microsoft-cn | [SRS](geo/geosite/microsoft-cn.srs) / [JSON](geo/geosite/microsoft-cn.json) | 189 |
 | mihoyo-cn | [SRS](geo/geosite/mihoyo-cn.srs) / [JSON](geo/geosite/mihoyo-cn.json) | 17 |
 | private | [SRS](geo/geosite/private.srs) / [JSON](geo/geosite/private.json) | 133 |
-| proxy | [SRS](geo/geosite/proxy.srs) / [JSON](geo/geosite/proxy.json) | 31,390 |
+| proxy | [SRS](geo/geosite/proxy.srs) / [JSON](geo/geosite/proxy.json) | 31,392 |
 | sniffer-filter | [SRS](geo/geosite/sniffer-filter.srs) / [JSON](geo/geosite/sniffer-filter.json) | 7 |
 | taiwan | [SRS](geo/geosite/taiwan.srs) / [JSON](geo/geosite/taiwan.json) | 19 |
 | telegram | [SRS](geo/geosite/telegram.srs) / [JSON](geo/geosite/telegram.json) | 21 |

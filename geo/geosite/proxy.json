@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\.akamaized\\.net$",
         "1password.drift.click",
         "a.ppy.sh",
         "a4e8s8k3.map2.ssl.hwcdn.net",
@@ -31260,6 +31259,7 @@
         "youtube"
       ],
       "domain_regex": [
+        "(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\.akamaized\\.net$",
         "(^|\\.)13mei[5-7]\\.buzz$",
         "(^|\\.)18j[efg]\\.life$",
         "(^|\\.)18jmttios[0-9]{2}\\.com$",

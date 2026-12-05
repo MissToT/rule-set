@@ -1,5 +1,4 @@
 payload:
-  - '(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\.akamaized\.net$'
   - '+.ad.games.dmm.com'
   - '+.ads-pixiv.net'
   - '+.bluekai.com'

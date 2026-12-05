@@ -11,3 +11,5 @@
 +.nttsolmare.com
 free-binb-cmoa.akamaized.net
 binb-cmoa.akamaized.net
+cmoa.akamaized.net
+(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\.akamaized\\.net$

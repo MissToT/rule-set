@@ -3,8 +3,10 @@
   "rules": [
     {
       "domain": [
+        "(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\\\.akamaized\\\\.net$",
         "api-p.videomarket.jp",
         "binb-cmoa.akamaized.net",
+        "cmoa.akamaized.net",
         "free-binb-cmoa.akamaized.net"
       ],
       "domain_suffix": [

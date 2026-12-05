@@ -1,4 +1,5 @@
 payload:
+  - '(?i)^[a-z0-9.-]*cmoa[a-z0-9.-]*\\.akamaized\\.net$'
   - '*1drv*'
   - '*1e100*'
   - '*abema*'
@@ -30681,6 +30682,7 @@ payload:
   - 'cloudflare.epicgamescdn.com'
   - 'cloudsync-prod.s3.amazonaws.com'
   - 'clubhouse.pubnubapi.com'
+  - 'cmoa.akamaized.net'
   - 'cn.widevine.com'
   - 'community.oneplus.com'
   - 'connectivitycheck.gstatic.com'

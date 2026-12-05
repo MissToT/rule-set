@@ -9,3 +9,5 @@
 # シーモア
 +.cmoa.jp
 +.nttsolmare.com
+free-binb-cmoa.akamaized.net
+binb-cmoa.akamaized.net

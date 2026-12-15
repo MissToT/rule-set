@@ -1,6 +1,6 @@
 # Sing-box 代理规则集
 
-最后更新: 2026-12-14 16:53:02 (UTC+8)
+最后更新: 2026-12-15 22:54:02 (UTC+8)
 
 ## GeoSite 域名规则
 
@@ -38,7 +38,7 @@
 | 规则名称 | 格式 | 条目数 |
 | :--- | :---: | :---: |
 | ai | [SRS](geo/geoip/ai.srs) / [JSON](geo/geoip/ai.json) | 145 |
-| china | [SRS](geo/geoip/china.srs) / [JSON](geo/geoip/china.json) | 18,017 |
+| china | [SRS](geo/geoip/china.srs) / [JSON](geo/geoip/china.json) | 18,040 |
 | cloudflare | [SRS](geo/geoip/cloudflare.srs) / [JSON](geo/geoip/cloudflare.json) | 899 |
 | google | [SRS](geo/geoip/google.srs) / [JSON](geo/geoip/google.json) | 6,681 |
 | home | [SRS](geo/geoip/home.srs) / [JSON](geo/geoip/home.json) | 2 |

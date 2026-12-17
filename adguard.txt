@@ -1,6 +1,6 @@
 ! Title: AdGuard Rule List
-! Updated: 2026-12-17 09:16:11
-! Total Rules: 102282
+! Updated: 2026-12-18 07:19:51
+! Total Rules: 102279
 @@||ad.azure.com^
 @@||ads.finance^
 @@||ads.taboola.com^
@@ -84028,15 +84028,12 @@
 ||ai.m.taobao.com^
 ||ai.taobao.com^
 ||c-adash.m.taobao.com^
-||click.mz.simba.taobao.com^
-||click.tz.simba.taobao.com^
 ||dsp.simba.taobao.com^
 ||fav.simba.taobao.com^
 ||g.click.taobao.com^
 ||h-adashx4yt.ut.taobao.com^
 ||m-adash.m.taobao.com^
 ||m.simba.taobao.com^
-||mclick.simba.taobao.com^
 ||nbsdk-baichuan.taobao.com^
 ||openjmacs.m.taobao.com^
 ||pindao.huoban.taobao.com^

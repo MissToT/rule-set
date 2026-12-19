@@ -56,5 +56,3 @@ c.aurx.top
 cdn.aurx.top
 # 臻影
 zy.kingemby.com
-# 予初
-+.yuchu.tv

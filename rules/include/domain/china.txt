@@ -18,5 +18,3 @@ sub1.sntp.me
 api.hills.im
 # 良心云
 +.liangxin.xyz
-# 再漫画
-+.zaimanhua.com

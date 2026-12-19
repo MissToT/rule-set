@@ -6,5 +6,3 @@
 +.workbuddy.host
 +.workbuddy.link
 +.blackberry.com
-# 再漫画
-+.zaimanhua.com

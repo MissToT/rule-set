@@ -73,3 +73,5 @@ gy1.66990000.xyz
 # 臻影
 movie.kingemby.com
 emby.kingemby.xyz
+# 予初
++.yuchu.tv

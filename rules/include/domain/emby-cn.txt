@@ -57,4 +57,5 @@ cdn.aurx.top
 # 臻影
 zy.kingemby.com
 # cc emby
+ccemby.eu.org
 +.ccemby.eu.org

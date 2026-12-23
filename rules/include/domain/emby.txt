@@ -75,3 +75,8 @@ movie.kingemby.com
 emby.kingemby.xyz
 # 予初
 +.yuchu.tv
+# cc emby
+ccemby.eu.org
+play.ccisp.eu.org
++.ccemby.eu.org
++.ccisp.eu.org

@@ -58,4 +58,6 @@ cdn.aurx.top
 zy.kingemby.com
 # cc emby
 ccemby.eu.org
+play.ccisp.eu.org
 +.ccemby.eu.org
++.ccisp.eu.org

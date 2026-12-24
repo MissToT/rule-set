@@ -1,5 +1,5 @@
 ! Title: AdGuard Rule List
-! Updated: 2026-12-24 07:56:29
+! Updated: 2026-12-25 07:53:26
 ! Total Rules: 104134
 @@||ad.azure.com^
 @@||ads.finance^
@@ -104093,15 +104093,15 @@
 "jmapiproxy3.cc",
 "jmapiproxy4.cc",
 "jmapiproxyxxx.vip",
+"jmcomic-fb.vip",
+"jmcomic-zzz.one",
+"jmcomic-zzz.org",
 "jmcomic.group",
 "jmcomic.ltd",
 "jmcomic.me",
 "jmcomic.mobi",
 "jmcomic.moe",
 "jmcomic.rocks",
-"jmcomic-fb.vip",
-"jmcomic-zzz.one",
-"jmcomic-zzz.org",
 "jmcomic1.city",
 "jmcomic1.me",
 "jmcomic1.mobi",

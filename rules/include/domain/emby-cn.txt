@@ -56,3 +56,7 @@ c.aurx.top
 cdn.aurx.top
 # 臻影
 zy.kingemby.com
+# 光影
++.aurx.top
+emby.aurx.top
+cdn.aurx.top

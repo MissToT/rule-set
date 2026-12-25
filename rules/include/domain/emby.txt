@@ -80,3 +80,8 @@ ccemby.eu.org
 play.ccisp.eu.org
 +.ccemby.eu.org
 +.ccisp.eu.org
+# 略略略
+42a39b3544d00fbe62753977d357ef71.r2.cloudflarestorage.com
+emby1.5671234.xyz
+emby2.5671234.xyz
+emby18.5671234.xyz

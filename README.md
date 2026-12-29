@@ -1,12 +1,12 @@
 # Sing-box 代理规则集
 
-最后更新: 2026-12-28 07:28:11 (UTC+8)
+最后更新: 2026-12-29 10:44:58 (UTC+8)
 
 ## GeoSite 域名规则
 
 | 规则名称 | 格式 | 条目数 |
 | :--- | :---: | :---: |
-| adblock | [SRS](geo/geosite/adblock.srs) / [JSON](geo/geosite/adblock.json) | 105,506 |
+| adblock | [SRS](geo/geosite/adblock.srs) / [JSON](geo/geosite/adblock.json) | 107,309 |
 | adblock-filter | [SRS](geo/geosite/adblock-filter.srs) / [JSON](geo/geosite/adblock-filter.json) | 4 |
 | ai | [SRS](geo/geosite/ai.srs) / [JSON](geo/geosite/ai.json) | 255 |
 | china | [SRS](geo/geosite/china.srs) / [JSON](geo/geosite/china.json) | 111,943 |
@@ -38,7 +38,7 @@
 | 规则名称 | 格式 | 条目数 |
 | :--- | :---: | :---: |
 | ai | [SRS](geo/geoip/ai.srs) / [JSON](geo/geoip/ai.json) | 148 |
-| china | [SRS](geo/geoip/china.srs) / [JSON](geo/geoip/china.json) | 18,311 |
+| china | [SRS](geo/geoip/china.srs) / [JSON](geo/geoip/china.json) | 18,310 |
 | cloudflare | [SRS](geo/geoip/cloudflare.srs) / [JSON](geo/geoip/cloudflare.json) | 914 |
 | google | [SRS](geo/geoip/google.srs) / [JSON](geo/geoip/google.json) | 6,698 |
 | home | [SRS](geo/geoip/home.srs) / [JSON](geo/geoip/home.json) | 2 |

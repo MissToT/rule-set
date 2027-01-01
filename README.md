@@ -1,12 +1,12 @@
 # Sing-box 代理规则集
 
-最后更新: 2026-12-31 23:55:47 (UTC+8)
+最后更新: 2027-01-01 09:11:02 (UTC+8)
 
 ## GeoSite 域名规则
 
 | 规则名称 | 格式 | 条目数 |
 | :--- | :---: | :---: |
-| adblock | [SRS](geo/geosite/adblock.srs) / [JSON](geo/geosite/adblock.json) | 107,309 |
+| adblock | [SRS](geo/geosite/adblock.srs) / [JSON](geo/geosite/adblock.json) | 108,726 |
 | adblock-filter | [SRS](geo/geosite/adblock-filter.srs) / [JSON](geo/geosite/adblock-filter.json) | 4 |
 | ai | [SRS](geo/geosite/ai.srs) / [JSON](geo/geosite/ai.json) | 258 |
 | china | [SRS](geo/geosite/china.srs) / [JSON](geo/geosite/china.json) | 111,973 |

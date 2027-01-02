@@ -61,3 +61,6 @@ cdn.kingemby.com
 +.aurx.top
 emby.aurx.top
 cdn.aurx.top
+# MYGO
+mygo.agagag.eu.org
+mygo2.agagag.eu.org

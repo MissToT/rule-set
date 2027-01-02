@@ -85,3 +85,5 @@ play.ccisp.eu.org
 emby1.5671234.xyz
 emby2.5671234.xyz
 emby18.5671234.xyz
+# MYGO
+mygo3.agagag.eu.org
